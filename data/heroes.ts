@@ -1,0 +1,178 @@
+export interface LegalHero {
+  id: number;
+  name: string;
+  years: string;
+  title: string;
+  emoji: string;
+  image: string;
+  shortBio: string;
+  fullBio: string;
+  famousQuote: string;
+  achievements: string[];
+  funFact: string;
+}
+
+export const legalHeroes: LegalHero[] = [
+  {
+    id: 1,
+    name: "Ruth Bader Ginsburg",
+    years: "1933–2020",
+    title: "Supreme Court Justice & Champion of Gender Equality",
+    emoji: "👩‍⚖️",
+    image: "RBG",
+    shortBio: "The 'Notorious RBG' spent her life fighting for equal rights and became one of the most beloved Supreme Court justices in history.",
+    fullBio: "Ruth Bader Ginsburg graduated first in her class at Columbia Law School but struggled to find a job because she was a woman. She turned that injustice into fuel, co-founding the ACLU Women's Rights Project and arguing 6 landmark gender discrimination cases before the Supreme Court — winning 5! Appointed to the Court in 1993, she served for 27 years, becoming a cultural icon known for her powerful dissents.",
+    famousQuote: "I ask no favor for my sex. All I ask of our brethren is that they take their feet off our necks.",
+    achievements: [
+      "Won 5 of 6 gender discrimination cases before the Supreme Court",
+      "Co-founded the ACLU Women's Rights Project",
+      "Second woman ever appointed to the Supreme Court",
+      "Served 27 years on the Supreme Court",
+    ],
+    funFact: "RBG did 20 pushups a day well into her 80s and was known for her fashionable collars (jabots) that she wore over her robes!",
+  },
+  {
+    id: 2,
+    name: "Thurgood Marshall",
+    years: "1908–1993",
+    title: "First African American Supreme Court Justice",
+    emoji: "⚖️",
+    image: "MARSHALL",
+    shortBio: "From arguing against segregation to serving on the Supreme Court, Thurgood Marshall changed the face of American justice forever.",
+    fullBio: "Thurgood Marshall was rejected from the University of Maryland Law School because of his race — so he later sued them and won! As lead counsel for the NAACP, he argued 32 cases before the Supreme Court and won 29 of them, including the historic Brown v. Board of Education. In 1967, President Johnson appointed him as the first African American Supreme Court Justice, where he served for 24 years.",
+    famousQuote: "Equal justice under law is not merely a caption on the facade of the Supreme Court building. It is perhaps the most inspiring ideal of our society.",
+    achievements: [
+      "Won Brown v. Board of Education, ending school segregation",
+      "Won 29 of 32 cases argued before the Supreme Court",
+      "First African American Supreme Court Justice",
+      "Led the NAACP Legal Defense Fund for over 20 years",
+    ],
+    funFact: "Marshall was once almost lynched while investigating a case in Tennessee, but he escaped and went right back to work the next day!",
+  },
+  {
+    id: 3,
+    name: "Abraham Lincoln",
+    years: "1809–1865",
+    title: "Self-Taught Lawyer & 16th President",
+    emoji: "🎩",
+    image: "LINCOLN",
+    shortBio: "The 'Rail-Splitter' taught himself law, became one of Illinois' top attorneys, and then freed millions as President.",
+    fullBio: "Abraham Lincoln had less than a year of formal schooling but taught himself law by reading Blackstone's Commentaries by firelight. He became a successful trial lawyer known for his honesty (earning the nickname 'Honest Abe') and his powerful courtroom storytelling. His legal career prepared him for the presidency, where he signed the Emancipation Proclamation and pushed for the 13th Amendment to abolish slavery.",
+    famousQuote: "A lawyer's time and advice are his stock in trade.",
+    achievements: [
+      "Self-taught lawyer — never attended law school",
+      "Argued over 5,000 cases in Illinois courts",
+      "Signed the Emancipation Proclamation freeing enslaved people",
+      "Pushed through the 13th Amendment abolishing slavery",
+    ],
+    funFact: "Lincoln once won a murder case by using a farmer's almanac to prove the moonlight was too dim for the witness to see what they claimed!",
+  },
+  {
+    id: 4,
+    name: "Sonia Sotomayor",
+    years: "1954–present",
+    title: "First Hispanic Supreme Court Justice",
+    emoji: "🌟",
+    image: "SOTOMAYOR",
+    shortBio: "From a Bronx housing project to the Supreme Court, Sotomayor's journey proves that determination can overcome any obstacle.",
+    fullBio: "Sonia Sotomayor grew up in a housing project in the Bronx, was diagnosed with diabetes at age 8, and lost her father at 9. Inspired by the TV show Perry Mason, she dreamed of becoming a judge. She earned a scholarship to Princeton, graduated from Yale Law School, and worked as a prosecutor, corporate lawyer, and federal judge before President Obama appointed her to the Supreme Court in 2009.",
+    famousQuote: "I strive never to forget the real-world consequences of my decisions on individuals, businesses, and government.",
+    achievements: [
+      "First Hispanic and Latina Supreme Court Justice",
+      "Graduated summa cum laude from Princeton University",
+      "Served as a federal judge for 17 years before the Supreme Court",
+      "Her children's books inspire young readers to pursue their dreams",
+    ],
+    funFact: "As a kid, Sotomayor wanted to be a detective like Nancy Drew, but when she learned she couldn't because of her diabetes, she decided to become a judge instead!",
+  },
+  {
+    id: 5,
+    name: "Nelson Mandela",
+    years: "1918–2013",
+    title: "Lawyer, Freedom Fighter & President of South Africa",
+    emoji: "✊",
+    image: "MANDELA",
+    shortBio: "Mandela used his legal training to fight apartheid, endured 27 years in prison, and emerged to lead a nation toward justice.",
+    fullBio: "Nelson Mandela studied law and opened South Africa's first Black law firm with Oliver Tambo. They provided free or low-cost legal help to Black South Africans facing unjust apartheid laws. His activism led to a life sentence in prison, where he spent 27 years. After his release, he negotiated the end of apartheid and became South Africa's first Black president in 1994, promoting reconciliation over revenge.",
+    famousQuote: "I learned that courage was not the absence of fear, but the triumph over it.",
+    achievements: [
+      "Co-founded South Africa's first Black law firm",
+      "Led the fight against apartheid and racial segregation",
+      "First Black president of South Africa",
+      "Won the Nobel Peace Prize in 1993",
+    ],
+    funFact: "Even in prison, Mandela continued studying law, earning his law degree through a correspondence course from the University of London!",
+  },
+  {
+    id: 6,
+    name: "Sandra Day O'Connor",
+    years: "1930–2023",
+    title: "First Woman on the U.S. Supreme Court",
+    emoji: "🏛️",
+    image: "OCONNOR",
+    shortBio: "Despite being offered only secretarial jobs after law school, O'Connor broke the ultimate glass ceiling in American law.",
+    fullBio: "Sandra Day O'Connor graduated third in her class from Stanford Law School in 1952 but couldn't get a job as a lawyer — firms only offered her secretarial positions because she was a woman. Undeterred, she entered public service, became an Arizona state senator, and then a judge. In 1981, President Reagan appointed her as the first woman on the Supreme Court, where she served for 24 years as a crucial swing vote.",
+    famousQuote: "The power I exert on the court depends on the power of my arguments, not on my gender.",
+    achievements: [
+      "First woman appointed to the U.S. Supreme Court",
+      "Served 24 years on the Supreme Court (1981–2006)",
+      "First female majority leader of a state senate (Arizona)",
+      "Key swing vote in many landmark decisions",
+    ],
+    funFact: "O'Connor grew up on a remote cattle ranch in Arizona with no running water. She could brand cattle and fix fences before she was 10!",
+  },
+  {
+    id: 7,
+    name: "Bryan Stevenson",
+    years: "1959–present",
+    title: "Founder of Equal Justice Initiative",
+    emoji: "⚔️",
+    image: "STEVENSON",
+    shortBio: "A modern-day hero who has saved dozens of wrongly condemned people from death row and fights for criminal justice reform.",
+    fullBio: "Bryan Stevenson founded the Equal Justice Initiative and has dedicated his career to helping the poor, the wrongly condemned, and those trapped in the criminal justice system. He has won reversals, relief, or release for over 140 wrongly condemned people on death row. His book 'Just Mercy' was adapted into a major film and has inspired a new generation of lawyers.",
+    famousQuote: "Each of us is more than the worst thing we've ever done.",
+    achievements: [
+      "Won relief for over 140 wrongly condemned prisoners",
+      "Founded the Equal Justice Initiative",
+      "Argued and won multiple cases before the Supreme Court",
+      "Author of 'Just Mercy' — adapted into a hit film",
+    ],
+    funFact: "Stevenson has received over 40 honorary doctoral degrees and was named one of the most influential people in the world by Time magazine!",
+  },
+  {
+    id: 8,
+    name: "Mahatma Gandhi",
+    years: "1869–1948",
+    title: "Lawyer Who Changed the World Through Nonviolence",
+    emoji: "🕊️",
+    image: "GANDHI",
+    shortBio: "Gandhi used his legal education to develop nonviolent resistance and led India's independence movement.",
+    fullBio: "Mohandas Gandhi studied law in London and began his legal career in South Africa, where he experienced racial discrimination firsthand. He developed the concept of 'satyagraha' (nonviolent resistance) to fight unjust laws. Returning to India, he led the independence movement against British rule, using strikes, marches, and civil disobedience. His legal training shaped his understanding of rights and justice.",
+    famousQuote: "Be the change you wish to see in the world.",
+    achievements: [
+      "Developed the philosophy of nonviolent resistance",
+      "Led India's independence movement",
+      "Inspired civil rights movements worldwide",
+      "Used legal training to fight racial discrimination in South Africa",
+    ],
+    funFact: "Gandhi was so shy in his first courtroom appearance that he couldn't speak and had to hand the case to another lawyer!",
+  },
+  {
+    id: 9,
+    name: "Dolores Huerta",
+    years: "1930–present",
+    title: "Labor Rights Advocate & Legal Activist",
+    emoji: "💪",
+    image: "HUERTA",
+    shortBio: "Co-founder of the National Farmworkers Association who used legal activism to fight for workers' rights.",
+    fullBio: "Dolores Huerta co-founded the National Farmworkers Association (later the United Farm Workers) with César Chávez. As a trained advocate and negotiator, she organized strikes, boycotts, and lobbied for legislation protecting farmworkers. She negotiated the first collective bargaining agreement for farmworkers in U.S. history and continues to fight for civil rights, women's rights, and immigration reform.",
+    famousQuote: "Every moment is an organizing opportunity, every person a potential activist, every minute a chance to change the world.",
+    achievements: [
+      "Co-founded the United Farm Workers union",
+      "Negotiated the first farmworker contract in U.S. history",
+      "Coined the famous rallying cry 'Si, se puede!' (Yes, we can!)",
+      "Received the Presidential Medal of Freedom in 2012",
+    ],
+    funFact: "Huerta coined the phrase 'Si, se puede!' ('Yes, we can!') which later inspired Barack Obama's presidential campaign slogan!",
+  },
+];
